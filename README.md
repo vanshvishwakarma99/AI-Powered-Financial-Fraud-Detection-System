@@ -13,6 +13,12 @@ Flags suspicious financial transactions using a supervised classifier and an uns
 |---|---|
 | ![Approved transaction](docs/screenshot_approve.png) | ![Blocked transaction](docs/screenshot_block.png) |
 
+### Why it was flagged
+![Score explanation and check history](docs/screenshot_explanation.png)
+
+### Scoring a CSV file
+![CSV upload results](docs/screenshot_upload.png)
+
 ## Features
 - Check one transaction and see what raised its score
 - Upload a CSV to score many transactions, filter and download the flagged ones
